@@ -1,0 +1,41 @@
+
+> rmart-admin-dashboard@1.0.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Compiled with warnings.
+
+[eslint] 
+src/pages/AddProductPage.tsx
+  Line 14:3:  'IconButton' is defined but never used  @typescript-eslint/no-unused-vars
+
+src/pages/DashboardPage.tsx
+  Line 123:6:  React Hook useEffect has missing dependencies: 'mockCategoryData' and 'mockRevenueData'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+src/pages/ProductsPage.tsx
+  Line 22:29:  'Visibility' is defined but never used  @typescript-eslint/no-unused-vars
+
+src/pages/SalesReportPage.tsx
+  Line 25:3:    'DateRange' is defined but never used         @typescript-eslint/no-unused-vars
+  Line 104:10:  'loading' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+File sizes after gzip:
+
+  263.85 kB  build/static/js/main.4173e038.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+
